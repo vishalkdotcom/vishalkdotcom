@@ -1,18 +1,32 @@
+<a href="https://vishalk.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./shelf-dark.png">
+    <img src="./shelf.png" alt="vishalk.com — illustrated boxes for awesomeapps.org, Snap2Paper, PDFGrid and PromptSurvey">
+  </picture>
+</a>
+
 # Vishal Kumar
 
-I’m a senior product engineer in Punjab, India. I have seven years of experience building products with React, Next.js and TypeScript.
+I’m a **senior product engineer** in Punjab, India. I’ve spent 12+ years building software, including seven years with React, Next.js and TypeScript.
 
-I design, build and run [awesomeapps.org](https://awesomeapps.org), a directory of free software. I choose what to list and guide AI coding agents through most of the implementation. I also build research tools and test how reliably AI can answer questions about software.
+## Currently building
 
-At Labor Solutions I built multilingual survey tools and helped move a React app to Next.js. Before that, I worked with Advance Auto Parts through Kaamwork. I built the dashboard their data scientists used to deploy models themselves.
+I run [**awesomeapps.org**](https://awesomeapps.org/), a directory that shows you what’s free in an app and where the limits are before you install it.
+
+I pick the apps, design the site and guide AI coding agents through most of the implementation. I also build agents to research software and test how accurately AI answers questions about it.
 
 ## Other projects
 
-- [Snap2Paper](https://mcq.vishalk.com/) turns a photo of a question sheet into a practice test.
-- [PDFGrid](https://pdfgrid.vishalk.com/) fits several PDF pages on one sheet. The files stay in your browser.
-- [PromptSurvey](https://qgenai.vercel.app/) lets you draft a survey with AI and rewrite individual questions.
-- [SupplyChain+](https://sc-plus.vercel.app/) is a prototype for investigating supplier complaints and reviewing case histories.
+- [SupplyChain+](https://sc-plus.vercel.app/) · A prototype for investigating supplier complaints and reviewing case histories.
+- [Snap2Paper](https://mcq.vishalk.com/) · Turn a photo of a question sheet into a practice test.
+- [PDFGrid](https://pdfgrid.vishalk.com/) · Fit several PDF pages on one sheet. Your files stay in the browser.
+- [PromptSurvey](https://qgenai.vercel.app/) · Draft a survey with AI and rewrite individual questions.
 
-I’m open to senior product and frontend engineering roles, including teams building AI applications.
+## Previous work
 
-[Portfolio](https://vishalk.com) · [Resume](https://vishalk.com/vishal-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/vishalkdotcom) · [hello@vishalk.com](mailto:hello@vishalk.com)
+- **Labor Solutions** · I built multilingual survey tools and helped migrate a React app to Next.js.
+- **Advance Auto Parts** via Kaamwork · I built a dashboard so data scientists could deploy models without filing an engineering ticket.
+
+I’m open to senior product and frontend engineering roles, particularly on teams building AI applications.
+
+[Portfolio](https://vishalk.com/) · [Resume](https://vishalk.com/vishal-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/vishalkdotcom/) · [hello@vishalk.com](mailto:hello@vishalk.com)
